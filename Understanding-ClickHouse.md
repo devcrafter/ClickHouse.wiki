@@ -4,8 +4,10 @@
 * Query Execution Pipeline explanation
 > * https://www.youtube.com/watch?v=n-C-6HYqB7Q
 > * https://www.youtube.com/watch?v=s127bDn-pD4
+> * EXPLAIN - https://youtu.be/ckChUkC3Pns?t=1347
 * Performance analyze
 > * [HighLoad: Анализ производительности запросов в ClickHouse](https://www.youtube.com/watch?v=ondHe_JUyW4)
+
 
 
 
