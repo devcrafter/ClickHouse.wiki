@@ -1,1 +1,1 @@
-[GitLab evaluation](https://gitlab.com/gitlab-org/incubation-engineering/apm/apm/-/issues/4#results)
+[ClickHouse evaluation at GitLab](https://gitlab.com/gitlab-org/incubation-engineering/apm/apm/-/issues/4)
