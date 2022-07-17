@@ -122,7 +122,7 @@ Query id: b9e4d952-7d18-4beb-a82e-4660aafcb319
 └─────────────────────────────────────────┘
 ```
 
-Distinct in order w/o read in order (17.3 GB RAM)
+Distinct in order w/o read in order (`17.3 GB RAM`)
 ```sql
 SELECT DISTINCT
     event_type,
@@ -164,7 +164,7 @@ Query id: a7849b71-b47a-4169-9df3-a5ee4998bb86
 │           MergeTreeInOrder × 28 0 → 1   │
 └─────────────────────────────────────────┘
 ```
-Distinct in order (13 GB RAM):
+Distinct in order (`13 GB RAM`):
 ```sql
 SELECT DISTINCT
     event_type,
