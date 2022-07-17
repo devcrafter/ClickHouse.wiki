@@ -226,3 +226,43 @@ Ok.
 
 0 rows in set. Elapsed: 300.012 sec. Processed 4.02 billion rows, 33.56 GB (13.39 million rows/s., 111.86 MB/s.)
 ```
+
+Ordinary DISTINCT (`40.85 GB RAM`)
+```sql
+EXPLAIN PIPELINE
+SELECT DISTINCT
+    event_type,
+    repo_name
+FROM github_events
+
+Query id: 20053a0b-4d38-43a7-a3d5-2e7562cfed07
+
+┌─explain──────────────────────────────┐
+│ (Expression)                         │
+│ ExpressionTransform                  │
+│   (Distinct)                         │
+│   DistinctTransform                  │
+│     Resize 16 → 1                    │
+│       (Distinct)                     │
+│       DistinctTransform × 16         │
+│         (Expression)                 │
+│         ExpressionTransform × 16     │
+│           (ReadFromMergeTree)        │
+│           MergeTreeThread × 16 0 → 1 │
+└──────────────────────────────────────┘
+
+11 rows in set. Elapsed: 0.009 sec.
+```
+```sql
+SELECT DISTINCT
+    event_type,
+    repo_name
+FROM github_events
+FORMAT `Null`
+
+Query id: 7d557c01-84be-4eb0-9ba6-322534da4580
+
+Ok.
+
+0 rows in set. Elapsed: 157.341 sec. Processed 4.02 billion rows, 38.35 GB (25.53 million rows/s., 243.71 MB/s.)
+```
