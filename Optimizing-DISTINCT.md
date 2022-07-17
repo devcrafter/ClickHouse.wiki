@@ -97,7 +97,7 @@ Query id: e5b5a9cf-f1df-4441-9f79-e274a949dbbd
 
 1 row in set. Elapsed: 35.431 sec. Processed 4.02 billion rows, 53.87 GB (113.36 million rows/s., 1.52 GB/s.)
 ```
-
+### Distinct in order w/o read in order (`17.23 GB RAM`)
 ```sql
 EXPLAIN PIPELINE
 SELECT DISTINCT
@@ -121,8 +121,6 @@ Query id: b9e4d952-7d18-4beb-a82e-4660aafcb319
 │           MergeTreeThread × 16 0 → 1    │
 └─────────────────────────────────────────┘
 ```
-
-Distinct in order w/o read in order (`17.3 GB RAM`)
 ```sql
 SELECT DISTINCT
     event_type,
@@ -137,6 +135,7 @@ Ok.
 0 rows in set. Elapsed: 150.402 sec. Processed 4.02 billion rows, 38.35 GB (26.70 million rows/s., 254.95 MB/s.)
 ```
 
+### Distinct in order (`13 GB RAM`):
 ```sql
 EXPLAIN PIPELINE
 SELECT DISTINCT
@@ -164,7 +163,6 @@ Query id: a7849b71-b47a-4169-9df3-a5ee4998bb86
 │           MergeTreeInOrder × 28 0 → 1   │
 └─────────────────────────────────────────┘
 ```
-Distinct in order (`13 GB RAM`):
 ```sql
 SELECT DISTINCT
     event_type,
@@ -181,8 +179,7 @@ Ok.
 
 0 rows in set. Elapsed: 370.207 sec. Processed 4.02 billion rows, 33.56 GB (10.85 million rows/s., 90.65 MB/s.)
 ```
-
-Ordinary DISTINCT with read in order (`41.2 GB RAM`)
+### Ordinary DISTINCT with read in order (`41.2 GB RAM`)
 ```sql
 EXPLAIN PIPELINE
 SELECT DISTINCT
@@ -226,8 +223,7 @@ Ok.
 
 0 rows in set. Elapsed: 300.012 sec. Processed 4.02 billion rows, 33.56 GB (13.39 million rows/s., 111.86 MB/s.)
 ```
-
-Ordinary DISTINCT (`40.85 GB RAM`)
+### Ordinary DISTINCT (`40.85 GB RAM`)
 ```sql
 EXPLAIN PIPELINE
 SELECT DISTINCT
