@@ -1,4 +1,4 @@
-# Talks
+# Topics
 * Good explanation how MergeTree store and access data
 > * [Адаптивная гранулярность индекса в MergeTree таблицах](https://www.youtube.com/watch?v=7pyNmackUTw)
 * Query Execution Pipeline explanation
@@ -8,8 +8,7 @@
 * Performance analyze
 > * [HighLoad: Анализ производительности запросов в ClickHouse](https://www.youtube.com/watch?v=ondHe_JUyW4)
 > * [Tools to analyse slow queries in ClickHouse](https://engineering.contentsquare.com/2022/tools-to-analyse-slow-query-clickhouse/)
-
-
-
+* MergeTree projections
+> * https://www.tinybird.co/blog-posts/projections
 
 
