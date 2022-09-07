@@ -10,5 +10,7 @@
 > * [Tools to analyse slow queries in ClickHouse](https://engineering.contentsquare.com/2022/tools-to-analyse-slow-query-clickhouse/)
 * MergeTree projections
 > * https://www.tinybird.co/blog-posts/projections
+* Compression
+> * How to speed up LZ4 decompression in ClickHouse? - https://habr.com/ru/company/yandex/blog/457612/
 
 
