@@ -12,5 +12,6 @@
 > * https://www.tinybird.co/blog-posts/projections
 * Compression
 > * How to speed up LZ4 decompression in ClickHouse? - https://habr.com/ru/company/yandex/blog/457612/
-
+* String optimizations
+> * [Оптимизация строк в ClickHouse. Доклад Яндекса](https://habr.com/ru/company/yandex/blog/492868/)
 
