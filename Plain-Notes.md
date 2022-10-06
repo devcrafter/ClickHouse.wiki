@@ -1,1 +1,0 @@
-- std::atomic - memory_ordering is used rarely, - can affect performance
