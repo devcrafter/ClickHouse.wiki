@@ -14,4 +14,6 @@
 > * How to speed up LZ4 decompression in ClickHouse? - https://habr.com/ru/company/yandex/blog/457612/
 * String optimizations
 > * [Оптимизация строк в ClickHouse. Доклад Яндекса](https://habr.com/ru/company/yandex/blog/492868/)
+* Memory optimizations
+> * https://prog.world/how-clickhouse-removes-its-own-code-from-memory-and-switches-to-using-huge-pages/
 
