@@ -16,4 +16,6 @@
 > * [Оптимизация строк в ClickHouse. Доклад Яндекса](https://habr.com/ru/company/yandex/blog/492868/)
 * Memory optimizations
 > * https://prog.world/how-clickhouse-removes-its-own-code-from-memory-and-switches-to-using-huge-pages/
+* JIT-компиляция запросов в ClickHouse
+> * https://www.youtube.com/watch?v=NAm90O8Bmr8
 
