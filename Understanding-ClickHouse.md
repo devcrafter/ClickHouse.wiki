@@ -24,5 +24,6 @@
 > https://github.com/ClickHouse/ClickHouse/blob/7d6d0676ce70a246796e15a6328941514e9eed45/src/Processors/Executors/ExecutingGraph.cpp#L215
 > https://github.com/ClickHouse/ClickHouse/blob/7d6d0676ce70a246796e15a6328941514e9eed45/src/Processors/Transforms/MergeSortingTransform.cpp#L224-L225
 > https://github.com/ClickHouse/ClickHouse/blob/7d6d0676ce70a246796e15a6328941514e9eed45/src/Processors/Transforms/SortingTransform.cpp#L229-L230
+> https://github.com/ClickHouse/ClickHouse/blob/7d6d0676ce70a246796e15a6328941514e9eed45/src/Processors/Transforms/MergeSortingTransform.cpp#L98
 
 
