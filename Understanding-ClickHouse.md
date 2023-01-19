@@ -20,6 +20,8 @@
 > * https://www.youtube.com/watch?v=NAm90O8Bmr8
 * Introspection
 > * track allocations with flamegraph - https://github.com/ClickHouse/ClickHouse/pull/38953
+* Materialized Views
+> * https://double.cloud/blog/posts/2022/12/performance-impact-of-materialized-views-in-clickhouse
 
 # Details
 * Dynamic pipeline
