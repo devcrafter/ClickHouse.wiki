@@ -11,6 +11,7 @@
 * MergeTree projections
 > * https://www.tinybird.co/blog-posts/projections
 > * https://clickhouse.com/docs/en/guides/improving-query-performance/sparse-primary-indexes/sparse-primary-indexes-multiple/#option-3-projections
+> * https://medium.com/datadenys/using-projections-to-speedup-queries-in-clickhouse-cd58e393b1cd
 * Compression
 > * How to speed up LZ4 decompression in ClickHouse? - https://habr.com/ru/company/yandex/blog/457612/
 * String optimizations
