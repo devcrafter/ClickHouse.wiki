@@ -19,6 +19,7 @@
 * Memory optimizations
 > * https://prog.world/how-clickhouse-removes-its-own-code-from-memory-and-switches-to-using-huge-pages/
 * JIT-компиляция запросов в ClickHouse
+> * https://maksimkita.com/blog/jit_in_clickhouse.html
 > * https://www.youtube.com/watch?v=NAm90O8Bmr8
 * Introspection
 > * track allocations with flamegraph - https://github.com/ClickHouse/ClickHouse/pull/38953
