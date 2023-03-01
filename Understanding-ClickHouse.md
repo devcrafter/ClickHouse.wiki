@@ -28,6 +28,10 @@
 * Materialized Views
 > * https://double.cloud/blog/posts/2022/12/performance-impact-of-materialized-views-in-clickhouse
 
+# Performance topics
+* Vectorization
+> * https://cvw.cac.cornell.edu/vector/default
+
 # Details
 * Dynamic pipeline
 > https://github.com/ClickHouse/ClickHouse/blob/7d6d0676ce70a246796e15a6328941514e9eed45/src/Processors/Executors/ExecutingGraph.cpp#L215
