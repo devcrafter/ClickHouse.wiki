@@ -25,6 +25,8 @@
 > * track allocations with flamegraph - https://github.com/ClickHouse/ClickHouse/pull/38953
 > * https://clickhouse.com/blog/monitoring-troubleshooting-select-queries-clickhouse
 > * https://clickhouse.com/blog/clickhouse-debugging-issues-with-system-tables
+> * https://www.youtube.com/watch?v=hP6G2Nlz_cA
+
 * Materialized Views
 > * https://double.cloud/blog/posts/2022/12/performance-impact-of-materialized-views-in-clickhouse
 
