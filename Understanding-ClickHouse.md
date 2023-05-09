@@ -29,7 +29,8 @@
 
 * Materialized Views
 > * https://double.cloud/blog/posts/2022/12/performance-impact-of-materialized-views-in-clickhouse
-
+* Hash tables
+> * https://www.youtube.com/watch?v=EoX82TEz2sQ
 # Performance topics
 * Vectorization
 > * https://cvw.cac.cornell.edu/vector/default
