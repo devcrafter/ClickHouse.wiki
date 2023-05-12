@@ -31,6 +31,9 @@
 > * https://double.cloud/blog/posts/2022/12/performance-impact-of-materialized-views-in-clickhouse
 * Hash tables
 > * https://www.youtube.com/watch?v=EoX82TEz2sQ
+* GROUP BY
+> * [Параллельный и распределённый GROUP BY](https://www.youtube.com/watch?v=SrucFOs8Y6c)
+
 # Performance topics
 * Vectorization
 > * https://cvw.cac.cornell.edu/vector/default
