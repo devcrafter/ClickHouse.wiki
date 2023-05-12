@@ -31,6 +31,7 @@
 > * https://double.cloud/blog/posts/2022/12/performance-impact-of-materialized-views-in-clickhouse
 * Hash tables
 > * https://www.youtube.com/watch?v=EoX82TEz2sQ
+> * [Zero cost-абстракции на примере хэш-таблиц в ClickHouse](https://www.youtube.com/watch?v=qcKwkmzwM_E)
 * GROUP BY
 > * [Параллельный и распределённый GROUP BY](https://www.youtube.com/watch?v=SrucFOs8Y6c)
 
