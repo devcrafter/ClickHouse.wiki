@@ -46,4 +46,7 @@
 > https://github.com/ClickHouse/ClickHouse/blob/7d6d0676ce70a246796e15a6328941514e9eed45/src/Processors/Transforms/SortingTransform.cpp#L229-L230
 > https://github.com/ClickHouse/ClickHouse/blob/7d6d0676ce70a246796e15a6328941514e9eed45/src/Processors/Transforms/MergeSortingTransform.cpp#L98
 
+# Crash analysis
+* good example
+> https://github.com/ClickHouse/ClickHouse/pull/49673#issuecomment-1539201910
 
