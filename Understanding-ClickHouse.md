@@ -34,6 +34,8 @@
 > * [Zero cost-абстракции на примере хэш-таблиц в ClickHouse](https://www.youtube.com/watch?v=qcKwkmzwM_E)
 * GROUP BY
 > * [Параллельный и распределённый GROUP BY](https://www.youtube.com/watch?v=SrucFOs8Y6c)
+* Parallel replicas
+> * https://www.tinybird.co/blog-posts/adding-join-support-for-parallel-replicas-on-clickhouse
 
 # Performance topics
 * Vectorization
