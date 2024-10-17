@@ -37,6 +37,8 @@
 > * [Параллельный и распределённый GROUP BY](https://www.youtube.com/watch?v=SrucFOs8Y6c)
 * Parallel replicas
 > * https://www.tinybird.co/blog-posts/adding-join-support-for-parallel-replicas-on-clickhouse
+* inserts / loading data
+> https://clickhouse.com/blog/supercharge-your-clickhouse-data-loads-part2
 
 # Performance topics
 * Vectorization
